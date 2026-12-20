@@ -1,0 +1,11 @@
+[
+  {
+    "id": "21cd4417-25c1-4f8b-9b09-bc93049c7b17",
+    "role": "Doctor",
+    "name": "John Doe",
+    "email": "johndoe@example.com",
+    "phone": "1234567890",
+    "passwordHash": "658892927e7aec006d9772e61421a346:e57e898b6eb9bd0507d6894a0cb1963335d1f101d6ba0ab31569bceb2898d2a57903572d4610763ed6ee05c4868c2fa7fd5a19021881deceb6f5deaeeabd5830",
+    "createdAt": "2026-12-20T05:14:35.966Z"
+  }
+]

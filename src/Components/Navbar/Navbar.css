@@ -1,0 +1,120 @@
+.sh-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 10px rgba(15, 37, 64, 0.04);
+}
+
+.sh-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav__links .link a {
+  font-weight: 500;
+  color: var(--text);
+  transition: color 0.18s ease;
+}
+
+.nav__links .link a:hover {
+  color: var(--primary);
+}
+
+.nav-btn {
+  padding: 0.48rem 1.15rem;
+  font-size: 0.9rem;
+}
+
+.nav__icon {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.35rem 0.65rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.profile-dropdown-wrapper {
+  position: relative;
+}
+
+.welcome-user {
+  background: transparent;
+  border: none;
+  color: var(--primary-dark);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.profile-dropdown-menu {
+  position: absolute;
+  top: 130%;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  min-width: 160px;
+  display: flex;
+  flex-direction: column;
+  padding: 0.35rem 0;
+}
+
+.profile-dropdown-menu a {
+  padding: 0.55rem 1rem;
+  font-size: 0.9rem;
+}
+
+.profile-dropdown-menu a:hover {
+  background: #f0f7ff;
+}
+
+@media (max-width: 860px) {
+  .nav__icon {
+    display: inline-block;
+  }
+
+  .nav__links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background: #ffffff;
+    border-bottom: 1px solid var(--border);
+    padding: 1.25rem;
+    box-shadow: var(--shadow);
+  }
+
+  .nav__links.active {
+    display: flex;
+  }
+}

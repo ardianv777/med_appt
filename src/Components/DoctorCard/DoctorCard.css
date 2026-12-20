@@ -1,0 +1,73 @@
+.doctor-card-container {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.35rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.doctor-card-details-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.doctor-card-profile-image-container {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: #eef6ff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.doctor-card-detail-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.doctor-card-detail-speciality {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.doctor-card-detail-experience,
+.doctor-card-detail-consultationfees {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.modalbg {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 37, 64, 0.55);
+  display: grid;
+  place-items: center;
+  z-index: 400;
+  padding: 1rem;
+}
+
+.doctorbg {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.2);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.9rem;
+  border: none;
+  background: transparent;
+  font-size: 1.5rem;
+  cursor: pointer;
+}

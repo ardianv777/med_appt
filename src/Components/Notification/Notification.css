@@ -1,0 +1,25 @@
+.notification-container {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 250;
+  max-width: 320px;
+}
+
+.appointment-card {
+  background: var(--primary);
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 12px 28px rgba(21, 101, 192, 0.35);
+}
+
+.appointment-card__title {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.appointment-card__message {
+  margin: 0.2rem 0;
+  font-size: 0.88rem;
+}

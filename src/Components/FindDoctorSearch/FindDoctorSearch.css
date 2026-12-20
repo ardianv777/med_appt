@@ -1,0 +1,74 @@
+.finddoctor {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.finddoctor-header h1 {
+  margin: 0 0 0.4rem;
+  font-size: 2rem;
+}
+
+.finddoctor-header p {
+  margin: 0 0 1.25rem;
+  color: var(--text-muted);
+}
+
+.search-doctor-container {
+  max-width: 620px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.doctor-search-box {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.search-doctor-input-box {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  font-size: 0.95rem;
+  background: #ffffff;
+}
+
+.search-doctor-input-box:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.search-doctor-input-results {
+  position: absolute;
+  top: 112%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  z-index: 50;
+  overflow: hidden;
+  text-align: left;
+}
+
+.search-doctor-result-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f5fb;
+}
+
+.search-doctor-result-item:hover {
+  background: #eef6ff;
+}
+
+.search-result-type {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-left: auto;
+}
