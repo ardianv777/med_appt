@@ -1,6 +1,6 @@
-# StayHealthy — Front-End Development Capstone Project
+# Medical Appointment Booking (StayHealthy)
 
-**StayHealthy** is a responsive non-profit healthcare web platform built with **React.js**, **Vite**, **HTML5**, **CSS3**, and an **Express.js** authentication API. As part of StayHealthy's *Go Digital* initiative, it helps patients in remote and underserved areas connect with doctors anytime and from anywhere.
+**Medical Appointment Booking (StayHealthy)** is a responsive non-profit healthcare web platform built with **React.js**, **Vite**, **HTML5**, **CSS3**, and an **Express.js** authentication API. As part of StayHealthy's *Go Digital* initiative, it helps patients in remote and underserved areas connect with doctors anytime and from anywhere.
 
 ## Features
 - **Landing Page & Navigation Bar** (`Home`, `Appointments`, `Instant Consultation`, `Reviews`, `Sign Up`, `Login`, `Profile`, `Reports`, and `Logout`)

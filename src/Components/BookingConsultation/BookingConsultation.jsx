@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import FindDoctorSearch from '../FindDoctorSearch/FindDoctorSearch.jsx';
 import DoctorCard from '../DoctorCard/DoctorCard.jsx';
 
@@ -12,7 +13,14 @@ const DOCTORS = [
 ];
 
 const BookingConsultation = () => {
-  const [selectedSpeciality, setSelectedSpeciality] = useState('');
+  const [searchParams] = useSearchParams();
+  const [selectedSpeciality, setSelectedSpeciality] = useState(
+    searchParams.get('speciality') || ''
+  );
+
+  useEffect(() => {
+    setSelectedSpeciality(searchParams.get('speciality') || '');
+  }, [searchParams]);
 
   const filteredDoctors = selectedSpeciality
     ? DOCTORS.filter((d) =>

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import './FindDoctorSearch.css';
 
 const initSpecialities = [
@@ -15,6 +16,7 @@ const FindDoctorSearch = ({ onSelectSpeciality }) => {
   const [doctorResultHidden, setDoctorResultHidden] = useState(true);
   const [searchDoctor, setSearchDoctor] = useState('');
   const [specialities] = useState(initSpecialities);
+  const navigate = useNavigate();
 
   const handleDoctorSelect = (speciality) => {
     setSearchDoctor(speciality);
@@ -22,6 +24,7 @@ const FindDoctorSearch = ({ onSelectSpeciality }) => {
     if (onSelectSpeciality) {
       onSelectSpeciality(speciality);
     }
+    navigate(`/appointments?speciality=${encodeURIComponent(speciality)}`);
   };
 
   const filteredSpecialities = specialities.filter((spec) =>

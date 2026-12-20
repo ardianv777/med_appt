@@ -119,8 +119,8 @@ app.put('/api/auth/user', (req, res) => {
   });
 });
 
-// Serve production Vite build when available
-const distDir = path.join(__dirname, '..', 'dist');
+// Serve production Vite build inside server/build when available
+const distDir = path.join(__dirname, 'build');
 if (fs.existsSync(distDir)) {
   app.use(express.static(distDir));
   app.get('*', (_req, res) => {
